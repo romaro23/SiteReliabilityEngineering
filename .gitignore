@@ -1,0 +1,5 @@
+.agents/
+.gemini/
+.idea/
+.venv/
+.ipynb_checkpoints/
